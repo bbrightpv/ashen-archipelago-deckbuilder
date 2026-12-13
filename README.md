@@ -1,6 +1,10 @@
-# Ashen Archipelago — Relic Diver
+# ashen-archipelago-deckbuilder
 
-An original roguelike deckbuilder in one static page. Chart a drowned volcanic
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/bbrightpv/ashen-archipelago-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/bbrightpv/ashen-archipelago-deckbuilder/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+
+Ashen Archipelago — Relic Diver: an original roguelike deckbuilder in one static page. Chart a drowned volcanic
 archipelago across a branching map of eight isles — combat, elites, rest camps,
 a tide-market shop and strange events — building a deck of tide, ember and bone
 as you go. Every route ends at the Caldera Heart: silence it and the run ends in
