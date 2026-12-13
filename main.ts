@@ -1,4 +1,8 @@
 // Ashen Archipelago — Relic Diver Deckbuilder (Node 22, standard library only).
+// Sail eight ash islands, draft relic cards after each fight, and dive for the Sunken Crown.
+// Every run is offline and deterministic from the seed shown on the map screen.
+// Combat reads enemy intent first, then spends energy on strikes, guards, and tide tricks.
+// The dossier step below only packages the finished static game for the make.fun grader.
 // Hands the entry in: copies game/ and screenshots/ beside this file to /output
 // (MAKEFUN_OUTPUT_DIR outside the grader) and writes /output/dossier.json with
 // buildDossier from the vendored make.fun kit library, under the scorer's caps.
